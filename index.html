@@ -43,7 +43,7 @@ input[type="text"],input[type="date"],input[type="file"]{width:100%;padding:10px
             <input type="radio" name="prooftype" id="proofstu" value="exam" checked>
             <label for="proofstu">在校学生身份证明</label>
             <input type="radio" name="prooftype" id="proofcet" value="cet">
-            <label for="proofcet">大学英语四六级身份证明</label>
+            <label for="proofcet">大学外语等级考试身份证明</label>
         </div>
     </div>
     <div class="item">
@@ -280,7 +280,7 @@ function drawProof(data, photo) {
     ctx.font = 'bold 60px ' + FONT_TITLE;
     let titleY;
     if (data.isCet) {
-        ctx.fillText('全国大学外语四六级考试', W / 2, 210);
+        ctx.fillText('全国大学外语等级考试', W / 2, 210);
         ctx.fillText('在校学生身份证明', W / 2, 290);
         titleY = 290;
     } else {
